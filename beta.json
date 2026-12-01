@@ -1,10 +1,10 @@
 {
-  "version": "0.4.27",
-  "notes": "# Titan v0.4.27-beta.1\n\n- 科学绘图素材库扩展到 100 项审核素材，支持分类检索、收藏、个人素材和离线专题。已有图稿继续保存嵌入的素材副本。新版绘图首页提供模板预览、图稿搜索及归档数量。\n- 首页展示欢迎入口，WB、IF 和统计分析名称统一显示在顶栏。项目栏文字、设置与帮助页面布局和图标工具提示一并更新，显示字号集中在设置中调整。\n- Mac 使用中文菜单，可按当前工作区保存、导出、撤销和导航，退出时检查未保存的草稿。\n- Titan 智能体使用新版欢迎页和输入区，提供 Excel 整理与统计衔接。保留发送前确认、结果文件保存和预览重开。\n- AI 用量页与智能体兼容普通额度和无限额度；未核实的价格保留真实 tokens，并显示为待核账。\n- 消息页使用三栏布局，支持商户发单及买家核对、确认和切换订单。已完成本地联调；正式消息服务尚未部署，正式账号暂不能使用聊天和订单确认。\n- 修复顶栏分析名称处的 WB/IF 文件拖入，以及 IF 测量结果与自动保存同时返回时的后续保存冲突。\n- Windows 安装包改由 CircleCI 构建，GitHub 继续提供安装包、第三方许可和 SHA-256 校验文件。\n\nmacOS Apple Silicon 使用 DMG 或已有 Beta 更新入口。Windows x64 使用 EXE 安装包。",
+  "version": "0.5.0",
+  "notes": "# Titan 0.5.0 Beta 1\n\n本次将近期已完成并验收的桌面更新统一到 0.5.0，支持 macOS Apple Silicon 和 Windows x64。\n\n- 智能体支持持久对话、历史检索与压缩恢复、项目资料授权、只读计划和审批后写入；回复逐步显示，停止保留已生成片段和新草稿，后续停止不会误标先前已完成的回复。\n- 修正模型菜单的键盘导航，自动跳过不可选项；保存草稿时保留聊天阅读位置。\n- 增加公开文献检索与可追溯来源；支持 Luna 默认模型及既有模型选择、请求恢复、用量和账本记录。\n- 保留项目侧栏、跨项目整理、文件结果列表及 PDF/Markdown/表格/图片预览、模块最近记录筛选等已验收更新。\n- WB 图稿归属分析，支持选择 Excel、PDF 等结果输出；保留 IF/统计、科研绘图、日历、SOP 和消息入口。\n- 优化桌面包体与许可收集，保留科学运行库、中文字体、第三方声明和应用内 Beta 更新契约。\n- 账户与账本已迁至云端，原有账户和本地项目保留。本地分析继续免登录；模型转发目前仍依赖运营端 Mac 在线。\n\n这是 Beta 版本。自动化与合成数据验收不代表真实科研准确性认证；较长项目续轮仍可能因授权范围变化或报价等待达到限制而暂停。论文专用改写与完整 Harness 等规划功能不包含在本次完成范围。SOP/消息入口保留，相关独立服务能力以各自部署状态为准。\n\nmacOS 请下载 DMG 并将 Titan 放入“应用程序”，或使用应用内 Beta 更新；Windows 请下载安装程序。源码归档仅包含发行元数据，安装包与第三方声明分别列在附件中。",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/Goodoweswin/Titan/releases/download/v0.4.27-beta.1/Titan-0.4.27-macos-arm64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYkI4MTBtT0JIVEJDTmJWamJ6b09ZejV3eTdGZWEyaGxFdjVsV0UzNVkwU0UyQXJ2N01UdXFUL3lmM0xPc2swMkMyS0VsMTR4NVpHZnU1QzJNWVI0bncwZkxMcitxS2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjM3ODIwCWZpbGU6VGl0YW4uYXBwLnRhci5negl2ZXJzaW9uOjAuNC4yNwovL0pBSWJWUm9YY0I3NEZmcXZuNVkzcnQxTWppRG9LcU9jNzY4TzVlYnFoT3hNZGMvQ2dFMWlUYUVrRjNqQm5DRHdlT0xHT000TXFKQTNNc2ttREtCUT09Cg=="
+      "url": "https://github.com/Goodoweswin/Titan/releases/download/v0.5.0-beta.1/Titan-0.5.0-macos-arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYkI4MTBtT0JIVEhVRU1FU0xoMVczU25BSVpaKzhadVZWUW9OVm16RU5kc0Z3K1JOL3pndGNLc3JiWmYzbVVpK2F2MTNNV09GZXpkQVZCSlROL1JzbGErZkR5WWJsb1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI2NTEwCWZpbGU6VGl0YW4uYXBwLnRhci5negl2ZXJzaW9uOjAuNS4wCnZhOVB5RDdIOER0ckM5bUVwTHU4emppVytRMllnZ28xYmM1UGx4VGVldWlabTdsT0JhWmtjVTJsZCtiQTdGYUt3aHE4YWoycDByU3d6VXVsaFpNMENRPT0K"
     }
   }
 }
