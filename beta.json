@@ -1,10 +1,10 @@
 {
-  "version": "0.5.0",
-  "notes": "# Titan 0.5.0 Beta 1\n\n本次将近期已完成并验收的桌面更新统一到 0.5.0，支持 macOS Apple Silicon 和 Windows x64。\n\n- 智能体支持持久对话、历史检索与压缩恢复、项目资料授权、只读计划和审批后写入；回复逐步显示，停止保留已生成片段和新草稿，后续停止不会误标先前已完成的回复。\n- 修正模型菜单的键盘导航，自动跳过不可选项；保存草稿时保留聊天阅读位置。\n- 增加公开文献检索与可追溯来源；支持 Luna 默认模型及既有模型选择、请求恢复、用量和账本记录。\n- 保留项目侧栏、跨项目整理、文件结果列表及 PDF/Markdown/表格/图片预览、模块最近记录筛选等已验收更新。\n- WB 图稿归属分析，支持选择 Excel、PDF 等结果输出；保留 IF/统计、科研绘图、日历、SOP 和消息入口。\n- 优化桌面包体与许可收集，保留科学运行库、中文字体、第三方声明和应用内 Beta 更新契约。\n- 账户与账本已迁至云端，原有账户和本地项目保留。本地分析继续免登录；模型转发目前仍依赖运营端 Mac 在线。\n\n这是 Beta 版本。自动化与合成数据验收不代表真实科研准确性认证；较长项目续轮仍可能因授权范围变化或报价等待达到限制而暂停。论文专用改写与完整 Harness 等规划功能不包含在本次完成范围。SOP/消息入口保留，相关独立服务能力以各自部署状态为准。\n\nmacOS 请下载 DMG 并将 Titan 放入“应用程序”，或使用应用内 Beta 更新；Windows 请下载安装程序。源码归档仅包含发行元数据，安装包与第三方声明分别列在附件中。",
+  "version": "0.5.1",
+  "notes": "# Titan0.5.1Beta2\n\n统一近期已经完成并验收的更新，支持macOS AppleSilicon和Windowsx64。\n\n- 模型菜单展示实际模型名称与当前服务可用的模型，保留平台目录、计费及兼容性约束。\n- Word（.docx）和文本PDF材料支持上传、检索及带来源回答，引用可定位至段落或页码；撤回、历史恢复及原请求/费用记录继续保留。\n- 智能体可选操作解说，显示当前步骤并保留停止、草稿和重开恢复；修正混合联网请求中对本地历史检索的拒绝范围。\n- 统一创建、WB结果导出和组图导出窗口，保留预览、格式和DPI设置；修正原生WebKit下紧凑导出弹窗压扁的问题。\n- 保留本地WB/IF/统计、科研绘图、日历、SOP和消息入口，以及已有账户、项目和分析。云端账户注册及文档协议沿用已验收服务。\n\nW1.4父预算候选、完整论文写作闭环及其他未完成验收的规划不在本次完成范围。合成数据与自动化测试不代表真实科研准确性认证；各项原生、Windows界面及模型调用覆盖以最终验收记录为准。模型转发仍依赖运营端Mac在线，本地分析继续免登录。\n\nMac请下载DMG并拖入“应用程序”，也可使用原Beta更新入口；Windows请下载安装程序。安装包和第三方许可分别列出，GitHub自动生成的源码归档仅包含发行元数据。",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/Goodoweswin/Titan/releases/download/v0.5.0-beta.1/Titan-0.5.0-macos-arm64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYkI4MTBtT0JIVEhVRU1FU0xoMVczU25BSVpaKzhadVZWUW9OVm16RU5kc0Z3K1JOL3pndGNLc3JiWmYzbVVpK2F2MTNNV09GZXpkQVZCSlROL1JzbGErZkR5WWJsb1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI2NTEwCWZpbGU6VGl0YW4uYXBwLnRhci5negl2ZXJzaW9uOjAuNS4wCnZhOVB5RDdIOER0ckM5bUVwTHU4emppVytRMllnZ28xYmM1UGx4VGVldWlabTdsT0JhWmtjVTJsZCtiQTdGYUt3aHE4YWoycDByU3d6VXVsaFpNMENRPT0K"
+      "url": "https://github.com/Goodoweswin/Titan/releases/download/v0.5.1-beta.2/Titan-0.5.1-macos-arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYkI4MTBtT0JIVFArZlR6bmNVWVQ0d0ZYUFY4WFJNaGlpenNYTUNndGZZYmJWV28wdzgyM3hMcXJmQUQ2WFRDc2YzdlFjTDU5b1Jpb1RoUDJOM0prSk0zTm9uZzNPQVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA2MjMxCWZpbGU6VGl0YW4uYXBwLnRhci5negl2ZXJzaW9uOjAuNS4xCm9rdlhES1ZYdXFVZEpzM3NZWTRITUhONFI1anFRU3FoTis5bHF1WUZYMU1mZ1hSY3hUcTc1ZE1OUDI1T1hSYkJKNW56NU1SU2tRbGV5VjR5K0dIekJRPT0K"
     }
   }
 }
