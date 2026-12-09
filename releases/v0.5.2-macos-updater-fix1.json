@@ -1,0 +1,45 @@
+{
+  "version": "0.5.2",
+  "tag": "v0.5.2",
+  "channel": "stable",
+  "packagingRevision": "macos-updater-fix1",
+  "privateSourceCommit": "f9e0fbfd6adb4f6319bed46e259bec0025ef44b8",
+  "formalAppMainSHA256": "1aebb70d88e7396018101d2c4e15999edfb2ff2fbea5d19d17257dee46b166e6",
+  "payloadEntries": 1516,
+  "payloadEqualsUnchangedFormalApp": true,
+  "packagingChange": "COPYFILE_DISABLE=1; omit AppleDouble archive headers; no product recompilation",
+  "packagingOperatorSHA256": "02ac12a7b66a89f801c3cbde85a6c4b3ec5fa89fbd7e2037c7837155e5979e11",
+  "supersedes": {
+    "name": "Titan-0.5.2-macos-arm64.app.tar.gz",
+    "sha256": "b34e7ace0f312b8ac98607e9d8b4eff61606092701ac8345769bc1f0216a011b",
+    "reason": "SDK installation rejected top-level AppleDouble metadata; original bytes retained as history"
+  },
+  "assets": [
+    {
+      "name": "SHA256SUMS-macos-updater-fix1.txt",
+      "size": 232,
+      "sha256": "c972bd5b934f83451ec1371fae9337ae423f76acef7d6c87968b874e7bd3bed8"
+    },
+    {
+      "name": "Titan-0.5.2-macos-arm64-updater-fix1.app.tar.gz",
+      "size": 100504842,
+      "sha256": "830ba6dc2c530b5d9ea2a4a3c291a3d1e1a34e392814dc80d7202398d2b48554"
+    },
+    {
+      "name": "Titan-0.5.2-macos-arm64-updater-fix1.app.tar.gz.sig",
+      "size": 464,
+      "sha256": "4833acbb91edf32dc05480de5890c2884a41c59d16eb161c1f3d5e3191dd25bb"
+    }
+  ],
+  "sdkValidation": {
+    "SDKVersion": "2.14.1",
+    "fromVersion": "0.5.1",
+    "version": "0.5.2",
+    "installed": true,
+    "negativeControlsPassed": true,
+    "completePayloadEqualsFormalApp": true,
+    "candidateEvidenceSHA256": "fc1da1039952b58b0be9b9c7b0301a5a6d45abeeacb1663b0fa947f9da62faea",
+    "installedPayloadManifestSHA256": "a757ac559ea26b97c069a8b3f0c457c7a82ccc8af25f8621f754986975ffe6d4",
+    "productionFeedChanged": false
+  }
+}
