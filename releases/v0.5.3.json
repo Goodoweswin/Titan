@@ -1,0 +1,42 @@
+{
+  "version": "0.5.3",
+  "tag": "v0.5.3",
+  "repository": "Goodoweswin/Titan",
+  "assets": [
+    {
+      "name": "SHA256SUMS.txt",
+      "size": 504,
+      "sha256": "2f6ab6ad2f3ec4cb3705e26dc2a52952f9941e90f3850f07161e55ee7c213836"
+    },
+    {
+      "name": "Titan-0.5.3-macos-arm64-third-party.zip",
+      "size": 1103230,
+      "sha256": "59fc37a1f5965e278c0e5c48be58132d712e99ab8953d25ab5a6960eaddab215"
+    },
+    {
+      "name": "Titan-0.5.3-macos-arm64.app.tar.gz",
+      "size": 100496766,
+      "sha256": "9e2d8499b62567dac43de9ce4490472ce787321f38381ca50ae8d8cbe8627696"
+    },
+    {
+      "name": "Titan-0.5.3-macos-arm64.app.tar.gz.sig",
+      "size": 444,
+      "sha256": "eb7fac6831c0275245ad93fca2bf966c0d63eb0679b63b9ed4649714a23730d9"
+    },
+    {
+      "name": "Titan-0.5.3-macos-arm64.app.zip",
+      "size": 102019397,
+      "sha256": "3895054833b75805c27b3a11d61a75abbbf1abe1690f795ad1a734c01e6c26ea"
+    },
+    {
+      "name": "Titan-0.5.3-macos-arm64.dmg",
+      "size": 100481388,
+      "sha256": "db01bab807809a74d54bc53b901835c8dfd629fda7437ebd4033d73a5b23cca5"
+    }
+  ],
+  "channel": "stable",
+  "platforms": [
+    "macos-arm64"
+  ],
+  "privateSourceCommit": "4259f2eeadaaf58b0ec1e101da2b869f55deee51"
+}
