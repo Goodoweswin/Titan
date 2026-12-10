@@ -1,0 +1,12 @@
+{
+  "version": "0.5.3",
+  "channel": "stable",
+  "releaseTag": "v0.5.3",
+  "notes": "# Titan 0.5.3：正式版更新渠道\n\n本次为 macOS Apple Silicon 提供更新渠道迁移版，沿用 0.5.2 正式版的功能范围、应用标识和更新签名密钥。\n\n- 已启用应用内更新的旧 Mac Beta 和 0.5.2 正式版可通过“检查更新”升级到本版。安装前请保存工作，安装完成后重启。\n- 本版正式客户端使用独立正式更新清单，并拒绝 Beta 或缺少渠道标记的更新信息；后续只接收正式版更新。\n- 原 Beta 更新地址保留为正式版迁移兼容入口。后续 Beta 使用独立 beta-v2.json 清单，不会推送给正式用户。\n- 智能体仍为“待发布”。保留原有账户、项目和本地分析数据，不新增登录要求。\n\nWindows 旧客户端尚未启用应用内自动安装，继续通过安装程序手动升级。当前 Windows 正式安装包为 [0.5.2](https://github.com/Goodoweswin/Titan/releases/tag/v0.5.2)；本次不将旧 Windows 包改名为 0.5.3。\n\nMac 可下载安装 DMG，或使用应用内更新。保留原本地 ad-hoc 签名及原更新密钥签名；Apple 开发者签名和公证状态未改变。",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/Goodoweswin/Titan/releases/download/v0.5.3/Titan-0.5.3-macos-arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYkI4MTBtT0JIVEVKdVpLT0NRTTdtT1FTMEM0OGV6a3RpTlNncHYzc1lIbGRrS0ZjOEpueEMrR0w5NGltRUFKZDE1cHdWQWRqQkZiOUpBeVYxdzB6dWlwTkxIdlRvQVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA1OTY3CWZpbGU6VGl0YW4tMC41LjMtbWFjb3MtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4zCjdIK2U1Y0w4bElXVFVPRlBLaEV5dS9pKytBbTBMOTE2aTBrVzRmSTAvMUpYRFE2Q3BwVzJRNS9uVXNXWUJpR2ZUVTIvUHUyT1RzdHRDVWtVa1ZDNURBPT0K"
+    }
+  }
+}
