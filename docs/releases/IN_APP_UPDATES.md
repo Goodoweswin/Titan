@@ -1,13 +1,21 @@
-# Titan 应用内更新
+# 升级到 Titan 0.6.0 正式版
 
-支持 Beta 更新的 Mac 版 Titan 在启动后会检查新版。发现新版时，左侧底部会显示「更新并重启」。
+升级前保存分析和图稿，备份项目与原始资料。升级后在「设置 → 关于 Titan」核对版本，再打开原项目、数据表和图稿检查。
 
-1. 保存正在处理的分析和组图。
-2. 点击「更新并重启」。Titan 会下载并验证更新包。下载期间也可以选择「稍后安装」。
-3. 重新启动后，在项目库中打开原来的项目。如系统提示访问项目文件夹，按提示选择所需的文件夹。
+## macOS
 
-有分析任务、条带候选或组图草稿待处理时，Titan 会暂存已下载的更新包，等处理完再继续安装。历史安装包如果没有应用内更新入口，可从 Releases 下载最新 Beta 手动安装。
+已支持应用内更新的旧 Mac Beta、0.5.2 和 0.5.3 可升级到 0.6.0。进入正式版后只接收正式版更新。
 
-Windows x64 使用新版 EXE 手动更新。先保存工作并退出旧版，再运行新版安装向导。
+1. 在 Titan 中选择「检查更新」，或使用发现新版后显示的「更新并重启」。
+2. 等待下载和校验。若有任务或未保存的草稿，请先处理，再继续安装。更新失败时请检查网络和保存状态，重新检查更新。
+3. 若没有应用内更新入口，请正常退出旧版，打开 [Mac 安装包](https://github.com/Goodoweswin/Titan/releases/download/v0.6.0/Titan-0.6.0-macos-arm64.dmg)，把 Titan 拖入「应用程序」替换原应用。
 
-[下载与校验](../INSTALL.md) · [全部版本](https://github.com/Goodoweswin/Titan/releases)
+## Windows
+
+Windows 目前采用手动更新。正常退出 Titan，下载并核对 [Windows 安装程序](https://github.com/Goodoweswin/Titan/releases/download/v0.6.0/Titan-0.6.0-windows-x64-setup.exe)，选择原安装目录覆盖安装，无需先卸载。安装完成后重新打开 Titan。
+
+## 功能变化
+
+智能体、文档问答和 AI 整理显示「待发布」，保留已有对话、项目及账户数据。普通表格可直接[导入统计](../QUICKSTART.md#表格导入)。
+
+[安装与校验](../INSTALL.md) · [本版说明](https://github.com/Goodoweswin/Titan/releases/tag/v0.6.0) · [用户指南](https://www.titanlab.work/guide)
