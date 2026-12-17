@@ -1,0 +1,27 @@
+{
+  "version": "0.6.1",
+  "tag": "v0.6.1",
+  "repository": "Goodoweswin/Titan",
+  "assets": [
+    {
+      "name": "SHA256SUMS-windows-x64.txt",
+      "size": 206,
+      "sha256": "b104ade43e3ba7ae5eea796df93465e5b3ff9fb2e35610f031c32651b895fc7c"
+    },
+    {
+      "name": "Titan-0.6.1-windows-x64-setup.exe",
+      "size": 86770289,
+      "sha256": "50811d6377a298696bd628acaeeeba5a47f3c73e999679c6a439fc5ea9195a30"
+    },
+    {
+      "name": "Titan-0.6.1-windows-x64-third-party.zip",
+      "size": 1133066,
+      "sha256": "54cc6337d0832c8d9937d079f6f66636272387c853d83a7fb5e533b912ed87f9"
+    }
+  ],
+  "channel": "stable",
+  "platforms": [
+    "windows-x64"
+  ],
+  "privateSourceCommit": "ab72bb61f6ee515ce33c721846f442d2c0da6795"
+}
