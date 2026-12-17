@@ -1,11 +1,11 @@
 # 安装、校验与更新
 
-[返回首页](../README.md) · [Titan 0.6.0 正式版](https://github.com/Goodoweswin/Titan/releases/tag/v0.6.0) · [官网使用指南](https://www.titanlab.work/guide)
+[返回首页](../README.md) · [Titan 0.6.1 正式版](https://github.com/Goodoweswin/Titan/releases/tag/v0.6.1) · [官网使用指南](https://www.titanlab.work/guide)
 
 | 系统 | 安装包 | SHA-256 校验文件 |
 | --- | --- | --- |
-| macOS 14 及以上 · Apple Silicon（M 系列） | **[下载 Mac 版 · DMG · 100.6 MB](https://github.com/Goodoweswin/Titan/releases/download/v0.6.0/Titan-0.6.0-macos-arm64.dmg)** | [Mac 校验文件](https://github.com/Goodoweswin/Titan/releases/download/v0.6.0/SHA256SUMS.txt) |
-| Windows 10 / 11 · x64 | **[下载 Windows 版 · EXE · 86.7 MB](https://github.com/Goodoweswin/Titan/releases/download/v0.6.0/Titan-0.6.0-windows-x64-setup.exe)** | [Windows 校验文件](https://github.com/Goodoweswin/Titan/releases/download/v0.6.0/SHA256SUMS-windows-x64.txt) |
+| macOS 14 及以上 · Apple Silicon（M 系列） | **[下载 Mac 版 · DMG · 101.5 MB](https://github.com/Goodoweswin/Titan/releases/download/v0.6.1/Titan-0.6.1-macos-arm64.dmg)** | [Mac 校验文件](https://github.com/Goodoweswin/Titan/releases/download/v0.6.1/SHA256SUMS.txt) |
+| Windows 10 / 11 · x64 | **[下载 Windows 版 · EXE · 86.8 MB](https://github.com/Goodoweswin/Titan/releases/download/v0.6.1/Titan-0.6.1-windows-x64-setup.exe)** | [Windows 校验文件](https://github.com/Goodoweswin/Titan/releases/download/v0.6.1/SHA256SUMS-windows-x64.txt) |
 
 暂未提供 Intel Mac、Windows ARM 或 Linux 专用安装包。安装包内含计算引擎，无需另装 Python。
 
@@ -16,18 +16,18 @@
 ### macOS 终端
 
 ```sh
-shasum -a 256 "Titan-0.6.0-macos-arm64.dmg"
+shasum -a 256 "Titan-0.6.1-macos-arm64.dmg"
 ```
 
-请对照 [SHA256SUMS.txt](https://github.com/Goodoweswin/Titan/releases/download/v0.6.0/SHA256SUMS.txt)。
+请对照 [SHA256SUMS.txt](https://github.com/Goodoweswin/Titan/releases/download/v0.6.1/SHA256SUMS.txt)。
 
 ### Windows PowerShell
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\Titan-0.6.0-windows-x64-setup.exe"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\Titan-0.6.1-windows-x64-setup.exe"
 ```
 
-请对照 [SHA256SUMS-windows-x64.txt](https://github.com/Goodoweswin/Titan/releases/download/v0.6.0/SHA256SUMS-windows-x64.txt)。
+请对照 [SHA256SUMS-windows-x64.txt](https://github.com/Goodoweswin/Titan/releases/download/v0.6.1/SHA256SUMS-windows-x64.txt)。
 
 ## 安装
 

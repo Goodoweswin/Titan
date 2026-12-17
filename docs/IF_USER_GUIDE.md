@@ -1,6 +1,6 @@
 # 免疫荧光强度分析与组图
 
-适用于 [Titan 0.6.0 正式版](https://github.com/Goodoweswin/Titan/releases/tag/v0.6.0)。[查看界面示例](https://www.titanlab.work/guide#if) · [安装指南](INSTALL.md)
+适用于 [Titan 0.6.1 正式版](https://github.com/Goodoweswin/Titan/releases/tag/v0.6.1)。[查看界面示例](https://www.titanlab.work/guide#if) · [安装指南](INSTALL.md)
 
 ## 选择视野和通道
 

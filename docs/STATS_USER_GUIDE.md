@@ -4,7 +4,7 @@
 
 ## 继续已有工作
 
-在 [0.6.0 正式版](https://github.com/Goodoweswin/Titan/releases/tag/v0.6.0) 的统计首页输入分析名或数据表名。「最近分析」可以继续之前的工作，「最近数据表」可直接打开指定表。确认表名、组别与行数后再编辑。[查看首页和图形示例](https://www.titanlab.work/guide#stats)
+在 [0.6.1 正式版](https://github.com/Goodoweswin/Titan/releases/tag/v0.6.1) 的统计首页输入分析名或数据表名。「最近分析」可以继续之前的工作，「最近数据表」可直接打开指定表。确认表名、组别与行数后再编辑。[查看首页和图形示例](https://www.titanlab.work/guide#stats)
 
 ## 开始使用
 
