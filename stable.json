@@ -1,14 +1,14 @@
 {
   "channel": "stable",
   "draft": false,
-  "notes": "# Titan 0.6.3 正式版（Apple Silicon Mac）\n\n本次提供 macOS arm64 正式安装包。Windows 0.6.3 仍在验收中；Windows 下载入口继续提供原 0.6.2，未激活 Windows 自动更新。\n\n- 合入 IF 画布与组图交互更新，保留 WB、科学绘图、统计、日历、SOP、设置和原项目读取能力。\n- 配置正式账户登录；已在本轮实际包验证安全保存、正常退出后新进程恢复同一账户及用量。\n- 关于页手动下载按平台转到官网固定入口。\n- 旧正式版和旧 Beta 的隔离副本已用原 SDK 验证下载、原公钥验签、安装、自动重启、数据读回及拒绝负例；正式源切换后的原版线上复验另行记录。\n\nAI 聊天与智能体继续显示“待发布”，正式包不执行、不恢复智能体任务；好友／商户消息保持开放。本轮已确认本人登录和消息服务连接，但没有第二测试账号，生产消息双向收发未实测；用户已明确接受该项仅限本次 Mac 0.6.3 的风险。\n\n建议先保存并备份项目。历史中已缺失的外链文件不会由更新恢复。应用内更新仅接收 stable 正式版，不提供 Beta 切换。\n\n下载：DMG 或 App ZIP 用于手动安装；app.tar.gz 与同名 .sig 为原 SDK 更新归档。SHA256SUMS.txt 用于完整性核对。macOS App 为 ad-hoc 代码签名；更新归档另由既有更新公钥验签，不宣称 Apple Developer ID 公证。",
+  "notes": "Mac0.6.4正式版：新增下载百分比与大小、网络等待提示和失败重试；保留原数据。智能体与AI聊天待发布。Windows未更新。",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYkI4MTBtT0JIVE9Fb3JsSDJDaUkxUGRqWkNEclZaWUxxUm40clZERHZrZ1hhdjBZUEUyOEJzU2F1MG9jVm1lUE1aY2djM2xqYTI0N3VKOUswTHJON3lYaWt1OFdWRmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM5NDMwCWZpbGU6VGl0YW4tMC42LjMtbWFjb3MtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuNi4zCmEzaGRWdVE5cEdFcmg4dGM2ODNuRS80MUZKb2U4TnI0cGhuZUZZMVYwS3U2UTdZb0p2K3NmQnVHc1dSQUZHRWlCNTM3MzVJMmpWTWFzUExKNnhkV0FnPT0K",
-      "url": "https://github.com/Goodoweswin/Titan/releases/download/v0.6.3/Titan-0.6.3-macos-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYkI4MTBtT0JIVExtQ1RncjAyVlh4cGt4bnFVaHhxczlxNXhmVlBkYjVEU3NqYXVaeDBLSE1RZUxKdUZPUklPcGVVdER1NEgvdzJnT2pMTFY0MFd2Q3NKUXE1WmpzU2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzExMjI1CWZpbGU6VGl0YW4tMC42LjQtbWFjb3MtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuNi40ClhCeHFXdW8rSTl1ejBIQ09mSXhrRHRZSGpLRVJ4R2Q1dk00RVJ1VGJJRFNVWmhRM3BYR0dUSkNrYytvc2JTaTFLOXoyZmhyOEl4T3VjamZCYmNTNUJBPT0K",
+      "url": "https://github.com/Goodoweswin/Titan/releases/download/v0.6.4/Titan-0.6.4-macos-arm64.app.tar.gz"
     }
   },
   "prerelease": false,
-  "releaseTag": "v0.6.3",
-  "version": "0.6.3"
+  "releaseTag": "v0.6.4",
+  "version": "0.6.4"
 }
