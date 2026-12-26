@@ -1,12 +1,14 @@
 {
-  "version": "0.6.2",
   "channel": "stable",
-  "releaseTag": "v0.6.2",
-  "notes": "# Titan 0.6.2 正式版（Mac）\n\n本次为 Apple 芯片 Mac 提供更新。Windows 继续使用 [0.6.1 正式版](https://github.com/Goodoweswin/Titan/releases/tag/v0.6.1)。\n\n- **切片与免疫荧光组图**支持把彩色切片和独立荧光通道放在同一张画布上。选定参考视野、旋转取景后，可以从主图创建一张或两张联动的局部放大图。\n- **可复用模板**支持保存图例、标注、文字框和色块。三通道、四通道模板更换样本时按通道名称匹配图片，便于比较不同样本。\n- **多画布导出**支持同页对照或每个样本单独排版。可以选择画布和导出格式，设置分辨率（DPI），单张或批量导出 PNG、TIFF、SVG 和 PDF。\n- **Western blot 定量**在只有内参时也能查看净积分。已有测量可直接查看，条带、背景和样本对应关系的复核提示仍会保留。\n- **日历和项目**可以查看同一项任务。从日历改期后，原日期的笔记仍保留在当天。\n- **科学绘图**支持手动标注、保存和导出。智能体仍显示“待发布”，正式版不开放执行。\n- **账户和消息**保留本地科研功能的免登录使用方式。消息需要登录 Titan 账户。\n\n升级前请保存工作、备份重要项目。含多画布或单张联动局部图的工程，请用本版或兼容的后续版本编辑。旧版可能无法打开或完整保存这些内容。支持应用内更新的旧版可以在设置中检查更新。手动安装请使用本页的 Mac DMG 或 App ZIP。下载后可用 SHA256SUMS.txt 核对文件，第三方许可随本版提供。",
+  "draft": false,
+  "notes": "# Titan 0.6.3 正式版（Apple Silicon Mac）\n\n本次提供 macOS arm64 正式安装包。Windows 0.6.3 仍在验收中；Windows 下载入口继续提供原 0.6.2，未激活 Windows 自动更新。\n\n- 合入 IF 画布与组图交互更新，保留 WB、科学绘图、统计、日历、SOP、设置和原项目读取能力。\n- 配置正式账户登录；已在本轮实际包验证安全保存、正常退出后新进程恢复同一账户及用量。\n- 关于页手动下载按平台转到官网固定入口。\n- 旧正式版和旧 Beta 的隔离副本已用原 SDK 验证下载、原公钥验签、安装、自动重启、数据读回及拒绝负例；正式源切换后的原版线上复验另行记录。\n\nAI 聊天与智能体继续显示“待发布”，正式包不执行、不恢复智能体任务；好友／商户消息保持开放。本轮已确认本人登录和消息服务连接，但没有第二测试账号，生产消息双向收发未实测；用户已明确接受该项仅限本次 Mac 0.6.3 的风险。\n\n建议先保存并备份项目。历史中已缺失的外链文件不会由更新恢复。应用内更新仅接收 stable 正式版，不提供 Beta 切换。\n\n下载：DMG 或 App ZIP 用于手动安装；app.tar.gz 与同名 .sig 为原 SDK 更新归档。SHA256SUMS.txt 用于完整性核对。macOS App 为 ad-hoc 代码签名；更新归档另由既有更新公钥验签，不宣称 Apple Developer ID 公证。",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/Goodoweswin/Titan/releases/download/v0.6.2/Titan-0.6.2-macos-arm64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYkI4MTBtT0JIVElrbmZIdklpRUl0UjlhQVBVeFBkdVJYTnZYcXY2UEVNbVczbzRxd0toNUFoN2QwMk5UOERyb1MxaFdBRXhXYzl3L0dPSVJZVmNrNnVHckRqSm8zR3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc3NTA4CWZpbGU6VGl0YW4tMC42LjItbWFjb3MtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuNi4yClcyQXllSC9sKzRqOFpPQ0hZdmd0bmRxaDF0U1NjZ3Rsc2NyaFNhNHZUeVRCMVNrRWpCZE9xVFh4OWd4MytTVWVuT2JkdHJkT0RQaG0zUTVMeUcrNURBPT0K"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYkI4MTBtT0JIVE9Fb3JsSDJDaUkxUGRqWkNEclZaWUxxUm40clZERHZrZ1hhdjBZUEUyOEJzU2F1MG9jVm1lUE1aY2djM2xqYTI0N3VKOUswTHJON3lYaWt1OFdWRmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM5NDMwCWZpbGU6VGl0YW4tMC42LjMtbWFjb3MtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuNi4zCmEzaGRWdVE5cEdFcmg4dGM2ODNuRS80MUZKb2U4TnI0cGhuZUZZMVYwS3U2UTdZb0p2K3NmQnVHc1dSQUZHRWlCNTM3MzVJMmpWTWFzUExKNnhkV0FnPT0K",
+      "url": "https://github.com/Goodoweswin/Titan/releases/download/v0.6.3/Titan-0.6.3-macos-arm64.app.tar.gz"
     }
-  }
+  },
+  "prerelease": false,
+  "releaseTag": "v0.6.3",
+  "version": "0.6.3"
 }
