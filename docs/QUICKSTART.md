@@ -1,5 +1,7 @@
 # 快速上手
 
+适用于 Mac 0.6.4／Windows 0.6.2。[完整指南与平台差异](README.md)。
+
 ## 用内置教程完成一次 WB 分析
 
 1. 打开 Titan，在 Western blot 工具页点击「教程」。示例是合成数据。
@@ -23,8 +25,8 @@
 
 <a id="excel-数据清洗"></a>
 
-0.6.1 正式版的智能体与 AI 整理显示「待发布」。表格导入可独立使用。
+当前两平台正式版的智能体与 AI 整理显示「待发布」。表格导入可独立使用。
 
 ## 项目与图稿
 
-在项目中保存和查看分析，使用「新增 → 安排任务」创建日程。需要绘制示意图时从「科学绘图」选择空白画布或模板。[查看项目与日历指南](https://www.titanlab.work/guide#project) · [科学绘图](https://www.titanlab.work/guide#figure)
+在项目中保存和查看分析，使用「新增 → 安排任务」创建日程。需要绘制示意图时从「科学绘图」选择空白画布或模板。[项目与恢复](HELP_REFERENCE.md#projects) · [日历](HELP_REFERENCE.md#calendar) · [科学绘图](SCIENTIFIC_FIGURE_GUIDE.md)

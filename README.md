@@ -14,23 +14,25 @@
 
 Titan 是面向实验研究的桌面工作台。你可以在本机完成 Western blot 定量与组图、免疫荧光强度分析、统计与科学绘图。使用本地分析工具、保存项目和图稿无需登录，免费使用。
 
-[官方网站](https://www.titanlab.work/) · [使用指南](https://www.titanlab.work/guide) · [快速上手](docs/QUICKSTART.md) · [反馈问题](https://github.com/Goodoweswin/Titan/issues)
+[官方网站](https://www.titanlab.work/) · [使用指南](docs/README.md) · [快速上手](docs/QUICKSTART.md) · [反馈问题](https://github.com/Goodoweswin/Titan/issues)
 
 ## 下载正式版
 
-**[Titan 0.6.1](https://github.com/Goodoweswin/Titan/releases/tag/v0.6.1)** 适用于 Apple Silicon Mac 和 Windows x64。请按系统选择安装包及对应的校验文件。
+当前正式版分别为 **[Mac 0.6.4](https://github.com/Goodoweswin/Titan/releases/tag/v0.6.4)**、**[Windows 0.6.2](https://github.com/Goodoweswin/Titan/releases/tag/v0.6.2)**。请按系统选择安装包及校验文件。
 
 | 系统 | 安装包 | SHA-256 校验文件 |
 | --- | --- | --- |
-| macOS 14 及以上 · Apple Silicon（M 系列） | **[下载 Mac 版 · DMG · 101.5 MB](https://github.com/Goodoweswin/Titan/releases/download/v0.6.1/Titan-0.6.1-macos-arm64.dmg)** | [Mac 校验文件](https://github.com/Goodoweswin/Titan/releases/download/v0.6.1/SHA256SUMS.txt) |
-| Windows 10 / 11 · x64 | **[下载 Windows 版 · EXE · 86.8 MB](https://github.com/Goodoweswin/Titan/releases/download/v0.6.1/Titan-0.6.1-windows-x64-setup.exe)** | [Windows 校验文件](https://github.com/Goodoweswin/Titan/releases/download/v0.6.1/SHA256SUMS-windows-x64.txt) |
+| macOS 14 及以上 · Apple Silicon（M 系列） | **[下载 Mac 版 · DMG · 116.5 MB](https://github.com/Goodoweswin/Titan/releases/download/v0.6.4/Titan-0.6.4-macos-arm64.dmg)** | [Mac 校验文件](https://github.com/Goodoweswin/Titan/releases/download/v0.6.4/SHA256SUMS.txt) |
+| Windows 10 / 11 · x64 | **[下载 Windows 版 · EXE · 87.3 MB](https://github.com/Goodoweswin/Titan/releases/download/v0.6.2/Titan-0.6.2-windows-x64-setup.exe)** | [Windows 校验文件](https://github.com/Goodoweswin/Titan/releases/download/v0.6.2/SHA256SUMS-windows-x64.txt) |
 
-升级前先保存工作并备份项目。已支持应用内更新的 Mac 可在 Titan 中检查更新。Windows 请正常退出旧版，运行新版 EXE 并选择原安装目录，无需先卸载。
+升级前先保存工作并备份项目。已支持应用内更新的 Mac 可在 Titan 中检查更新。Windows 更新源尚未启用，从早期版本迁移请正常退出旧版，运行官方 EXE 并选择原安装目录，无需先卸载。
 
-[安装与校验](docs/INSTALL.md) · [旧版升级](docs/releases/IN_APP_UPDATES.md) · [版本说明](https://github.com/Goodoweswin/Titan/releases/tag/v0.6.1) · [全部版本](https://github.com/Goodoweswin/Titan/releases)
+[安装与校验](docs/INSTALL.md) · [旧版升级](docs/releases/IN_APP_UPDATES.md) · [Mac 版本说明](https://github.com/Goodoweswin/Titan/releases/tag/v0.6.4) · [Windows 版本说明](https://github.com/Goodoweswin/Titan/releases/tag/v0.6.2) · [全部版本](https://github.com/Goodoweswin/Titan/releases)
 
-## 0.6.1 有哪些变化
+## 使用与帮助
 
+- Mac 0.6.4 新增更新下载百分比、大小、等待提示和失败重试。Windows 继续使用 0.6.2，本轮没有激活 Windows 更新源。
+- 全模块操作和常见问题已同步到 [GitHub 用户指南](docs/README.md)，应用内新增帮助随下次常规版本生效。
 - 框选 WB 条带后松开鼠标，立即预览泳道。目标默认「沿用内参」，也可「独立识别」。未配对时保留净积分，归一化比值留空。
 - 根据扣除局部背景后的积分面积建议主峰。可手动选峰或调整背景。遇到弱带、多峰或缺带时，请回到原图复核。
 - 泳道操作说明集中在「帮助 → Western blot → 泳道与条带」。首页公告支持自定义封面，阅读窗口适配主题、字号和窄屏触控。
@@ -51,7 +53,9 @@ Titan 是面向实验研究的桌面工作台。你可以在本机完成 Western
 | 选择通道和区域、校正背景、按模板组图 | [免疫荧光](docs/IF_USER_GUIDE.md) |
 | 导入 Excel、CSV、TSV 或粘贴数据 | [表格导入](docs/QUICKSTART.md#表格导入) |
 | 读取项目结果、设置统计方法、保存图形快照 | [统计与绘图](docs/STATS_USER_GUIDE.md) |
-| 安排任务、记录笔记、制作图稿 | [日历](https://www.titanlab.work/guide#calendar) · [科学绘图](https://www.titanlab.work/guide#figure) |
+| 安排任务、记录笔记、制作图稿 | [日历](docs/HELP_REFERENCE.md#calendar) · [科学绘图](docs/SCIENTIFIC_FIGURE_GUIDE.md) |
+
+Mac 生产消息双向收发未实测；Windows 0.6.2 尚未完成真实账户持久登录重开与完整应用内升级验收。原发行记录中的限制仍适用。
 
 ## 反馈与许可
 

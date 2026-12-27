@@ -1,11 +1,11 @@
 # 安装、校验与更新
 
-[返回首页](../README.md) · [Titan 0.6.1 正式版](https://github.com/Goodoweswin/Titan/releases/tag/v0.6.1) · [官网使用指南](https://www.titanlab.work/guide)
+[返回首页](../README.md) · [Mac 0.6.4](https://github.com/Goodoweswin/Titan/releases/tag/v0.6.4) · [Windows 0.6.2](https://github.com/Goodoweswin/Titan/releases/tag/v0.6.2) · [用户指南](README.md)
 
 | 系统 | 安装包 | SHA-256 校验文件 |
 | --- | --- | --- |
-| macOS 14 及以上 · Apple Silicon（M 系列） | **[下载 Mac 版 · DMG · 101.5 MB](https://github.com/Goodoweswin/Titan/releases/download/v0.6.1/Titan-0.6.1-macos-arm64.dmg)** | [Mac 校验文件](https://github.com/Goodoweswin/Titan/releases/download/v0.6.1/SHA256SUMS.txt) |
-| Windows 10 / 11 · x64 | **[下载 Windows 版 · EXE · 86.8 MB](https://github.com/Goodoweswin/Titan/releases/download/v0.6.1/Titan-0.6.1-windows-x64-setup.exe)** | [Windows 校验文件](https://github.com/Goodoweswin/Titan/releases/download/v0.6.1/SHA256SUMS-windows-x64.txt) |
+| macOS 14 及以上 · Apple Silicon（M 系列） | **[下载 Mac 版 · DMG · 116.5 MB](https://github.com/Goodoweswin/Titan/releases/download/v0.6.4/Titan-0.6.4-macos-arm64.dmg)** | [Mac 校验文件](https://github.com/Goodoweswin/Titan/releases/download/v0.6.4/SHA256SUMS.txt) |
+| Windows 10 / 11 · x64 | **[下载 Windows 版 · EXE · 87.3 MB](https://github.com/Goodoweswin/Titan/releases/download/v0.6.2/Titan-0.6.2-windows-x64-setup.exe)** | [Windows 校验文件](https://github.com/Goodoweswin/Titan/releases/download/v0.6.2/SHA256SUMS-windows-x64.txt) |
 
 暂未提供 Intel Mac、Windows ARM 或 Linux 专用安装包。安装包内含计算引擎，无需另装 Python。
 
@@ -16,18 +16,18 @@
 ### macOS 终端
 
 ```sh
-shasum -a 256 "Titan-0.6.1-macos-arm64.dmg"
+shasum -a 256 "Titan-0.6.4-macos-arm64.dmg"
 ```
 
-请对照 [SHA256SUMS.txt](https://github.com/Goodoweswin/Titan/releases/download/v0.6.1/SHA256SUMS.txt)。
+请对照 [SHA256SUMS.txt](https://github.com/Goodoweswin/Titan/releases/download/v0.6.4/SHA256SUMS.txt)。
 
 ### Windows PowerShell
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\Titan-0.6.1-windows-x64-setup.exe"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\Titan-0.6.2-windows-x64-setup.exe"
 ```
 
-请对照 [SHA256SUMS-windows-x64.txt](https://github.com/Goodoweswin/Titan/releases/download/v0.6.1/SHA256SUMS-windows-x64.txt)。
+请对照 [SHA256SUMS-windows-x64.txt](https://github.com/Goodoweswin/Titan/releases/download/v0.6.2/SHA256SUMS-windows-x64.txt)。
 
 ## 安装
 
@@ -41,3 +41,5 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\Titan-0.6.1-windows-x64-setup.exe
 - `.app.tar.gz` 与 `.sig` 供 Mac 应用内更新使用。手动安装推荐 DMG。
 - `third-party.zip` 包含对应平台的第三方许可。
 - GitHub 自动生成的 Source code 压缩包仅含该标签下的公开分发元数据，不能用于安装桌面应用。
+
+本轮只同步指南，未重新安装客户端。Windows 正式更新源未启用；原发行的登录恢复与升级验收限制继续适用，见[升级指南](releases/IN_APP_UPDATES.md)。
