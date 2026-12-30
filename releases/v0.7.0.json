@@ -1,0 +1,42 @@
+{
+  "tag": "v0.7.0",
+  "version": "0.7.0",
+  "privateSourceCommit": "5efad4901c5300a63abc3ae2eac67f1f42c37945",
+  "channel": "stable",
+  "platforms": [
+    "macos-arm64"
+  ],
+  "repository": "Goodoweswin/Titan",
+  "assets": [
+    {
+      "name": "SHA256SUMS.txt",
+      "size": 504,
+      "sha256": "25256d09ffb5739eba6c802c842e3dcb8809ce91ec5f8dd932f6ae368e005979"
+    },
+    {
+      "name": "Titan-0.7.0-macos-arm64-third-party.zip",
+      "size": 1109277,
+      "sha256": "8a93d790f8c226b70942dac38f9b1465a2626fdb27facf677d92168dd17cb2a6"
+    },
+    {
+      "name": "Titan-0.7.0-macos-arm64.app.tar.gz",
+      "size": 101412056,
+      "sha256": "035b5cf75e7ae58594803c29c092ed9a7650355b3dea6bb4767eaac42d9f67eb"
+    },
+    {
+      "name": "Titan-0.7.0-macos-arm64.app.tar.gz.sig",
+      "size": 444,
+      "sha256": "7c1a0c95af323a0dcb37ab76fe85535616ff208a825359e2df369a2cbc3fca3d"
+    },
+    {
+      "name": "Titan-0.7.0-macos-arm64.app.zip",
+      "size": 102539686,
+      "sha256": "e70e5aa16058ef3362823ae0bc0757878fd424a3fad322c13abbe46461cf999e"
+    },
+    {
+      "name": "Titan-0.7.0-macos-arm64.dmg",
+      "size": 115756111,
+      "sha256": "99c1eb2898668081c83deed05f113d2eab3aeb336e6e3bd1148e75eb0bffd911"
+    }
+  ]
+}
