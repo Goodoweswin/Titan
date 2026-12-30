@@ -1,14 +1,14 @@
 {
   "channel": "stable",
   "draft": false,
-  "notes": "Mac0.6.4正式版：新增下载百分比与大小、网络等待提示和失败重试；保留原数据。智能体与AI聊天待发布。Windows未更新。",
+  "notes": "Mac 0.7.0 开放 AI 聊天、附件摘录与文献检索，支持断流后恢复原回复，更新了 IF 组图取景、图层拖动和导出。首次使用 AI 聊天请重新登录。停止接收后服务端仍可能产生用量。智能体暂未开放。请保存工作后更新。",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYkI4MTBtT0JIVExtQ1RncjAyVlh4cGt4bnFVaHhxczlxNXhmVlBkYjVEU3NqYXVaeDBLSE1RZUxKdUZPUklPcGVVdER1NEgvdzJnT2pMTFY0MFd2Q3NKUXE1WmpzU2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzExMjI1CWZpbGU6VGl0YW4tMC42LjQtbWFjb3MtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuNi40ClhCeHFXdW8rSTl1ejBIQ09mSXhrRHRZSGpLRVJ4R2Q1dk00RVJ1VGJJRFNVWmhRM3BYR0dUSkNrYytvc2JTaTFLOXoyZmhyOEl4T3VjamZCYmNTNUJBPT0K",
-      "url": "https://github.com/Goodoweswin/Titan/releases/download/v0.6.4/Titan-0.6.4-macos-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYkI4MTBtT0JIVEt5ZUZkdGdqUGNKaTloa2RQMW4veVJoVThjbmVxeCsxbXlYKzR1ZXFyd1drcWkvV1VjOHRuR1FaOUVGSXJvVlZSSnBub05iK0VURGZYY3BqQWJiTVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3NjAzCWZpbGU6VGl0YW4tMC43LjAtbWFjb3MtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuNy4wCkV2eENrZEJXL3o0WklrdzZnUmhVSWR4L0YrMkhSeWw3WlRmRUh2RkJ3bmJXci94aytjYUNDZlp0ZUV0OXFpSmxpZ1dNczlFTnZCTnhBTkZ2VndhWUN3PT0K",
+      "url": "https://github.com/Goodoweswin/Titan/releases/download/v0.7.0/Titan-0.7.0-macos-arm64.app.tar.gz"
     }
   },
   "prerelease": false,
-  "releaseTag": "v0.6.4",
-  "version": "0.6.4"
+  "releaseTag": "v0.7.0",
+  "version": "0.7.0"
 }
